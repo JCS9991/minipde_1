@@ -64,15 +64,9 @@ reports/  figures/                   informe y figuras/tablas generadas
 - **Sensibilidad (opcional):** `activity1_sensitivity.py` rompe a propósito la Robin y la
   media de `k` y comprueba que el orden observado cae a 1.
 
-## Estado
-
-- [x] Malla, contornos, ensamblaje, solvers, tests, ejemplo.
-- [x] Estudio de convergencia (4 mallas, normas L∞ y L2, orden observado).
-- [x] Balance global de flujo y fuente.
-- [ ] Informe (6–8 páginas) y declaración de uso de IA.
-- [ ] Etiqueta `actividad1-v1.0` y hash del commit en el informe.
 
 ## Uso de herramientas de IA
 
-_Pendiente de completar: herramienta, tareas, partes afectadas, comprobaciones
-realizadas y cambios tras la revisión personal._
+Uso principal de generación de código.
+Verificación de procedimientos de cálculos, guiado y revisado personalmente.
+Dudas sobre el uso de VS Code, python y subida de archivos a github con la estructura necesaria.
