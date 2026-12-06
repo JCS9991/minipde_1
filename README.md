@@ -64,7 +64,10 @@ reports/  figures/                   informe y figuras/tablas generadas
 - **Sensibilidad (opcional):** `activity1_sensitivity.py` rompe a propósito la Robin y la
   media de `k` y comprueba que el orden observado cae a 1.
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> d9f27c23a8b35d9eced48d2cb2f9189e2b4d5cba
 ## Uso de herramientas de IA
 
 Uso principal de generación de código.
